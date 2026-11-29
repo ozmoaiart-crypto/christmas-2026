@@ -537,7 +537,7 @@ body.ent-image .enter{
 
 <style>
 /* スマホでは額縁を大きく */
-@media (max-width:640px){ :root{ --card:min(78vw,340px) !important } }
+@media (max-width:640px){ :root{ --card:min(78vw,340px) !important; --eye:50% !important } }
 </style>
 
 <style>
@@ -546,6 +546,11 @@ body.ent-image .enter{
   :root{ --eye:50% !important; --card:min(40vh,380px) !important }
   .pattern{ background-size:280px auto !important }
   .plate{ top:12px !important; bottom:auto !important; z-index:5 !important }
+}
+
+/* プロフィールへの扉（アーチ）の中にプロフィール画像を入れる */
+.exit .arch{
+  background:url("profile.png") center 28%/cover no-repeat !important;
 }
 </style>
 </head>
@@ -640,8 +645,8 @@ const ROOMS = [
       { file:"art01.png", title:"聖夜にひとつ、秘密のウィンク", caption:"きらめくツリーのそばから、いたずらっぽくウィンク。今夜だけの秘密を、そっと教えてくれそう。" },
       { file:"art02.png", title:"とっておきの贈りもの", caption:"大切そうに抱えたピンクのプレゼント。包みを開ける前から、幸せな気持ちでいっぱい。" },
       { file:"art03.png", title:"冬色のとびきりスマイル", caption:"色とりどりの光に包まれて、今日一番の笑顔を。見ているこちらまで幸せになる、クリスマスの始まり。" },
-      { file:"art04.png", title:"星降る街、真夜中のサンタ", caption:"タワーが輝く冬の夜。街のイルミネーションを背に、特別な聖夜の思い出を刻んで。" },
       { file:"art05.png", title:"ねえ、こっちを見て！", caption:"画面の向こうに手を伸ばす、無邪気な笑顔。まるであなたをクリスマスパーティーに誘っているみたい。" },
+      { file:"art04.png", title:"星降る街、真夜中のサンタ", caption:"タワーが輝く冬の夜。街のイルミネーションを背に、特別な聖夜の思い出を刻んで。" },
       { file:"art06.png", title:"待ちきれない、ときめき！", caption:"胸いっぱいに広がるクリスマスへの期待。思わず頬がゆるんでしまう、幸せな待ち合わせの時間。" },
       { file:"art07.png", title:"ツリーに願いを込めて", caption:"大きなクリスマスツリーの前で、そっと過ごすひととき。願いごとがひとつ、叶いますように。" },
       { file:"art08.png", title:"幸せをぎゅっと、ひと抱え", caption:"プレゼントを胸いっぱいに抱きしめて。嬉しさがあふれるその表情こそ、何よりの贈りもの。" },
