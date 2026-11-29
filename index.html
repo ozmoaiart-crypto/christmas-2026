@@ -539,6 +539,15 @@ body.ent-image .enter{
 /* スマホでは額縁を大きく */
 @media (max-width:640px){ :root{ --card:min(78vw,340px) !important } }
 </style>
+
+<style>
+/* PCでは柄を密にし、部屋プレートを左下の空きスペースへ（作品と重ならない位置） */
+@media (min-width:641px){
+  :root{ --eye:50% !important }
+  .pattern{ background-size:280px auto !important }
+  .plate{ top:auto !important; bottom:84px !important; z-index:5 !important }
+}
+</style>
 </head>
 <body>
 
@@ -622,7 +631,7 @@ const CONFIG = {
 if (/iPhone|iPad|Android/i.test(navigator.userAgent)) {
   CONFIG.links.forEach(l => {
     if (l.url.indexOf('store.line.me/stickershop/author/') >= 0)
-      l.url = 'https://line.me/S/shop/sticker/author/1364636';
+      l.url = 'https://line.me/R/shop/sticker/author/1364636';
   });
 }
 
